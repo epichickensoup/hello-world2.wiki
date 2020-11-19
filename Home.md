@@ -1,4 +1,4 @@
-# THis is a wiki!
+# This is a wiki!
 
 Can popgoesme700 edit this wiki?
 
